@@ -1,0 +1,15 @@
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.csproj.AssemblyReference.cache
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.AssemblyInfoInputs.cache
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.AssemblyInfo.cs
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.csproj.CoreCompileInputs.cache
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\net8.0\Avoider.deps.json
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\net8.0\Avoider.dll
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\net8.0\Avoider.pdb
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\net8.0\UnityEngine.dll
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\net8.0\UnityEngine.xml
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.csproj.Up2Date
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.dll
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\refint\Avoider.dll
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\Avoider.pdb
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\net8.0\ref\Avoider.dll

@@ -1,0 +1,13 @@
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.csproj.AssemblyReference.cache
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.AssemblyInfoInputs.cache
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.AssemblyInfo.cs
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.csproj.CoreCompileInputs.cache
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\netcoreapp2.1\Avoider.deps.json
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\netcoreapp2.1\Avoider.dll
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\netcoreapp2.1\Avoider.pdb
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\netcoreapp2.1\UnityEngine.dll
+C:\Users\jwste\source\repos\Avoider\Avoider\bin\Debug\netcoreapp2.1\UnityEngine.xml
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.csproj.Up2Date
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.dll
+C:\Users\jwste\source\repos\Avoider\Avoider\obj\Debug\netcoreapp2.1\Avoider.pdb
